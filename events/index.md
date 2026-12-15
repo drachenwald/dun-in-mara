@@ -9,19 +9,30 @@ There are also other events across Ireland and Britain - see the [Principality C
 
 ## Upcoming Events
 
-### [November 2026 Arts & Sciences Day](https://fienta.com/arts-sciences-day-188289). 
-21 November 2026, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin
-
-### [December 2026 Arts & Sciences Day](https://fienta.com/arts-sciences-day-188290)  
-12 December 2026, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin
-
 ### [Imbolc](/events/2027/imbolc/)
 30 January 2027, Clara Scout Den, Clara, Co. Offaly 
 
 ### [Strawberry Raid VI](/events/2027/strawberry-raid-vi/)
 2 - 7 June 2027, Sigginstown Castle, Co. Wexford
 
+### [Dublin Pride](/events/2027/pride-2027/)   
+*Note, this is not an SCA-organised event. Dun in Mara will be participating in the parade organised by Dublin LGBTQ Pride.*  
+26 June, 2027, Dublin city center
+
+### Duck Forth (WIP)
+14 August, 2027, Clara Scout Den, Clara, Co. Offaly 
+
+### Champions of Lough Devnaree
+17-19 September, 2027, Clara Scout Den, Clara, Co. Offaly 
+
+
 ## Previous events  
+
+### [December 2026 Arts & Sciences Day](https://fienta.com/arts-sciences-day-188290)  
+12 December 2026, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin
+
+### [November 2026 Arts & Sciences Day](https://fienta.com/arts-sciences-day-188289). 
+21 November 2026, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin
 
 ### [Kingdom University](/events/2026/kingdom-university/)  
 6-8 November, 2026, Glendalough International Hostel, Co. Wicklow
