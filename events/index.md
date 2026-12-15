@@ -22,7 +22,7 @@ There are also other events across Ireland and Britain - see the [Principality C
 ### Duck Forth (WIP)
 14 August, 2027, Clara Scout Den, Clara, Co. Offaly 
 
-### Champions of Lough Devnaree
+### [Champions of Lough Devnaree](/events/2027/cold/)
 17-19 September, 2027, Clara Scout Den, Clara, Co. Offaly 
 
 
