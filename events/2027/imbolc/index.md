@@ -20,7 +20,7 @@ As in past times people celebrated
 the Chailleach of winter giving sway to Brigid,   
 so shall we, with the making of candles, butter, and planting seeds.    
 
-**Food**
+**Food**  
 For the feast, we put a call to all who would join us, and hope ye answer.  
 We would love to highlight the foods that remained in February, those that were stored and preserved in all manners whether it be drying, curing, salting or other methods of preservation. We can share what we have preserved from now until the event, eat together and share our experiences.
 
@@ -33,13 +33,13 @@ If you don’t preserve anything, we would love for you to join us as well! Here
 • Baklava isn’t quite period, but there are very similar period desserts so we welcome it!  
 • Halwa, barfi, and almost all Middle Eastern sweet things are great!  
 
-**Activities**
+**Activities**  
 To be shared closer to the date
 <!-- During the day there will be the following activities:  
 - Candle Making  
 - Butter Making  
 - A&S Display  
-- Bardic   -->
+- Bardic -->
 
 Any questions can be directed to the event stewards, Gwerful an Filí.  
 
@@ -75,15 +75,13 @@ Children 12 and under: €0.00    -->
 
 
 ### Location: 
-TBD
-<!-- The event will be held at the Jim Kirwan Scout Hall in Clara, County Offaly.  
+The event will be held at the Jim Kirwan Scout Hall in Clara, County Offaly.  
 The site is moderately accessible, with some bumpy doorways. There is plenty of parking space for those driving, and it is also only a 5 minute walk from the nearest train station with connections to Dublin Heuston.   
 **Site Address:** 
 Jim Kirwan Scout Hall  
 Clara  
 Co. Offaly  
-R35 HT67    -->
-
+R35 HT67
 
 
 ### Staff
