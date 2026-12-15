@@ -1,12 +1,12 @@
 ---
-title: "Dublin Pride 🏳️‍🌈 2024"
+title: "Dublin Pride 🏳️‍🌈 2027"
 featuredImage: ../../images/pride-revel-banner.jpg
-excerpt: "27 June 2026. Dublin."
+excerpt: "26 June 20267. Dublin."
 ---
 
 ## Pride
 
-**27 June 2026**
+**26 June 2027**
 
 The SCA Shire of Dun In Mara will participate in Dublin's Pride Parade. Email Aodh at **aodhosiadhail@gmail.com** for more details! This page will be updated once we know where in the march we are, and where we'll meet up in advance. 
 
