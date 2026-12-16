@@ -9,17 +9,35 @@ There are also other events across Ireland and Britain - see the [Principality C
 
 ## Upcoming Events
 
+### [January 2027 Arts & Sciences Day](https://fienta.com/arts-sciences-day-223083)
+23 January 2027, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin
+
 ### [Imbolc](/events/2027/imbolc/)
 30 January 2027, Clara Scout Den, Clara, Co. Offaly 
 
+### [February 2027 Arts & Sciences Day](https://fienta.com/arts-sciences-day-223085)
+20 February 2027, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin  
+
+### [March 2027 Arts & Sciences Day](https://fienta.com/arts-sciences-day-223086)
+20 March 2027, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin  
+
+### [April 2027 Arts & Sciences Day](https://fienta.com/arts-sciences-day-223087)
+24 April 2027, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin
+
+### [May 2027 Arts & Sciences Day](https://fienta.com/arts-sciences-day-223088)
+15 May 2027, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin
+
 ### [Strawberry Raid VI](/events/2027/strawberry-raid-vi/)
 2 - 7 June 2027, Sigginstown Castle, Co. Wexford
+
+### [June 2027 Arts & Sciences Day](https://fienta.com/arts-sciences-day-223089)
+19 June 2027, Santry Community Resource Centre, Domville Court, Coolock Ln, Whitehall, Dublin 9, Co. Dublin
 
 ### [Dublin Pride](/events/2027/pride-2027/)   
 *Note, this is not an SCA-organised event. Dun in Mara will be participating in the parade organised by Dublin LGBTQ Pride.*  
 26 June, 2027, Dublin city center
 
-### Duck Forth (WIP)
+### Duck Forth
 14 August, 2027, Clara Scout Den, Clara, Co. Offaly 
 
 ### [Champions of Lough Devnaree](/events/2027/cold/)
