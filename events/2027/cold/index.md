@@ -77,7 +77,7 @@ Event Steward: Aodhan dha Cheist
 Deputy Event Steward:     
 Marshall in Charge:     
 Head Cook:     
-Reservations:     
+Reservations: Saskia de Quaasteniet    
 
 <!-- <div class="text-center m-4">
   <a class="btn btn-warning shadow m-2 w-50" href="https://fienta.com/champion"><i class="fas fa-ticket-alt me-1 m"></i> Book here</a><br />
