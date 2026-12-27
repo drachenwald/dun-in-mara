@@ -71,7 +71,12 @@ SCA Member: €20.00
 SCA Member - Unwaged/Student: €15.00   
 Children 12 and under: €0.00 
 
-There will be an archery practice on the Sunday, and if you wish to attend both days, you can purchase a combi ticket. 
+There will be an archery practice on the Sunday, and if you wish to attend both days, you can purchase a combi ticket:
+
+Combi ticket SCA member: €25.00  
+Combi ticket SCA member - unwaged: €20.00
+
+Tickets for only the Sunday practice are also available. 
 
 
 ### Location: 
