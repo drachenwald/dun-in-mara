@@ -34,12 +34,7 @@ If you don’t preserve anything, we would love for you to join us as well! Here
 • Halwa, barfi, and almost all Middle Eastern sweet things are great!  
 
 **Activities**  
-To be shared closer to the date
-<!-- During the day there will be the following activities:  
-- Candle Making  
-- Butter Making  
-- A&S Display  
-- Bardic -->
+To be shared closer to the date.  
 
 Any questions can be directed to the event stewards, Gwerful an Filí.  
 
