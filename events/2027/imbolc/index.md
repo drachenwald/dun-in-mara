@@ -67,11 +67,11 @@ If you wish to participate in the display, please contact Ingemar of Dun in Mara
 ## Event Fees
 
 TBA
-<!-- All fees include Fienta's administration fee.  
+All fees include Fienta's administration fee.  
 SCA Member: €20.00   
 SCA Member - Unwaged/Student: €15.00  
 Non-SCA Member: €25.00   
-Children 12 and under: €0.00    -->
+Children 12 and under: €0.00 
 
 
 ### Location: 
