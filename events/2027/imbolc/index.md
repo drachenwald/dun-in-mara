@@ -34,12 +34,15 @@ If you don’t preserve anything, we would love for you to join us as well! Here
 • Halwa, barfi, and almost all Middle Eastern sweet things are great!  
 
 **Activities**  
-To be shared closer to the date.  
+During the day there will be the following activities:  
+- Candle making
+- Weaving
+- Cheese making
 
 Any questions can be directed to the event stewards, Gwerful an Filí.  
 
-<!-- ### A&S Display
-The theme for Imbolc's A&S Display is "Light". So bring along your (_brightest or lightest_) A&S project and let us all enjoy the spark of your creativity. All entries that relate to or invoke the theme are welcome, and artisans are encouraged to be creative in their interpretation. Entries do not need to be created specifically for the display; artisans are welcome to enter something they have previously made. Entries do not need to be physical items; research entries are very welcome.
+### A&S Display
+The theme for Imbolc's A&S Display is "Spring Growth". So bring along your A&S project and let us all enjoy the spark of your creativity. All entries that relate to or invoke the theme are welcome, and artisans are encouraged to be creative in their interpretation. Entries do not need to be created specifically for the display; artisans are welcome to enter something they have previously made. Entries do not need to be physical items; research entries are very welcome.
 
 Documentation of your entry is encouraged but not strictly required. We encourage you to include a short document in your entry with
 your SCA name
@@ -49,7 +52,7 @@ what period and location it is attributed to
 any other information you would like to include (optional), e.g., how was it made in period, and who would have used it? What tools, materials and practices were used (and did you do anything differently in your entry?) You could also include sources you used for your research, describe your process for creating your entry, or talk about what you learned from creating it.
 All attendees are cordially invited to view the display, discuss their entries with participants and ask questions.
 
-If you wish to participate in the display, please contact Ingemar of Dun in Mara on Discord, email (nadja@ef.gy) or at the event so we can allocate a table to you.  -->
+If you wish to participate in the display, please contact Ingemar of Dun in Mara on Discord, email (nadja@ef.gy) or at the event so we can allocate a table to you.
 
 
 <div class="text-center m-4">
@@ -89,6 +92,8 @@ R35 HT67
 Event Stewards: Gwerful an Filí & Aoife ní Aodhagain 
 
 
-<!-- <div class="text-center m-4">
-  <a class="btn btn-warning shadow m-2 w-50" href="https://fienta.com/imbolc"><i class="fas fa-ticket-alt me-1 m"></i> Book here</a><br />
-</div> -->
+<div class="text-center m-4">
+  <a class="btn btn-warning shadow m-2 w-50" href="https://fienta.com/221948"><i class="fas fa-ticket-alt me-1 m"></i> Book here</a><br />
+</div>
+
+
