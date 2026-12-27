@@ -66,12 +66,12 @@ If you wish to participate in the display, please contact Ingemar of Dun in Mara
 <a name="eventfees"></a>
 ## Event Fees
 
-TBA
 All fees include Fienta's administration fee.  
 SCA Member: €20.00   
-SCA Member - Unwaged/Student: €15.00  
-Non-SCA Member: €25.00   
+SCA Member - Unwaged/Student: €15.00   
 Children 12 and under: €0.00 
+
+There will be an archery practice on the Sunday, and if you wish to attend both days, you can purchase a combi ticket. 
 
 
 ### Location: 
@@ -86,7 +86,8 @@ R35 HT67
 
 ### Staff
 
-Event Stewards: Gwerful an Filí
+Event Stewards: Gwerful an Filí & Aoife ní Aodhagain 
+
 
 <!-- <div class="text-center m-4">
   <a class="btn btn-warning shadow m-2 w-50" href="https://fienta.com/imbolc"><i class="fas fa-ticket-alt me-1 m"></i> Book here</a><br />
